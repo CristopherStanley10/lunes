@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Áreas y Perímetros</title>
+    <link rel="stylesheet" href="/public/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="section">
+            <h2>Cuadrado</h2>
+            <div>
+                <label for="idlado">¿Cuánto mide cada lado de tu cuadrado?</label>
+                <input type="number" name="lado" id="idlado">
+            </div>
+            <button class="button button--glow" id="btnCalcularAreaCuadrado">Calcular Área</button>
+            <button class="button button--glow" id="btnCalcularPerimetroCuadrado">Calcular Perímetro</button>
+            <button class="button button--glow" id="btnCalcularVolumen">Calcular Volumen</button>
+            <br/>
+            <p id="idRespuesta"></p>
+        </div>
+
+        <div class="section">
+            <h2>Triángulo</h2>
+            <div>
+                <label for="ladoTriangulo">¿Cuánto mide cada lado de tu triángulo?</label>
+                <input type="number" name="ladoTriangulo" id="ladoTriangulo">
+            </div>
+            <div>
+                <label for="baseTriangulo">¿Cuánto mide la base y la altura de tu triángulo?</label>
+                <input type="number" name="baseTriangulo" id="baseTriangulo">
+                <input type="number" name="alturaTriangulo" id="alturaTriangulo">
+            </div>
+            <button class="button button--glow" id="btnCalcularAreaTriangulo">Calcular Área</button>
+            <button class="button button--glow" id="btnCalcularPerimetroTriangulo">Calcular Perímetro</button>
+            <br/>
+            <p id="idRespuestaTriangulo"></p>
+        </div>
+
+        <div class="section">
+            <h2>Círculo</h2>
+            <div>
+                <label for="idEsfera">¿Cuánto mide el radio de tu círculo?</label>
+                <input type="number" name="lado" id="idEsfera">
+            </div>
+            <button class="button button--glow" id="btnCalcularDiametroDelCirculo">Calcular Diámetro</button>
+            <button class="button button--glow" id="btnCalcularAreaDelCirculo">Calcular Área</button>
+            <button class="button button--glow" id="btnCalcularPerimetroDelCirculo">Calcular Perímetro</button>
+            <br/>
+            <p id="idRespuestaEsfera"></p>
+        </div>
+    </div>
+
+    <script src="./public/js/index.js"></script>
+</body>
+</html>
